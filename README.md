@@ -33,14 +33,14 @@
 
 <h3> <a href="./assets/SalmaAlfawal-Resume.pdf"> 🛈 About Me </a> <a href="https://www.linkedin.com/in/salma-fawal12/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" height="20"/></a> <a href="mailto:fawal.salma@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" height="20"/></a> </h3>
 
-|🌱 I’m currently studying computer networking.|
+|🌱 Network Engineering Graduate.|
 |:---|
 |🔍 Learning Digital Forensics & Incident Response.| 
 |🔭 Exploring new worlds.|
  
 <img src="./assets/loading.gif" width="1000" height="10" align="center"/>
 
-> I am a Network Engineering student interested in **Digital Forensics (DFIR)**, Incident Response, **OSINT**, and Operating Systems. I love uncovering system stories hidden in memory, logs, and packets ~ while exploring the underlying amusement of code and art.
+> I am a Network Engineering graduate interested in **Digital Forensics and Incident Response (DFIR)**, **OSINT**, and Operating Systems.
 
 
 <br>
